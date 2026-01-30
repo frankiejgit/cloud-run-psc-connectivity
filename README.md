@@ -13,7 +13,7 @@ This repository demonstrates how to deploy a Python FastAPI service on Cloud Run
 
 ## Current Status
 
-The infrastructure and application are **fully deployed and operational**.
+The infrastructure and application were tested, and as of January 30 (2026), they are **fully deployed and operational**.
 - **Connectivity Established**: Cloud Run successfully connects to Cloud Storage and Vertex AI via the Private Service Connect endpoint (`10.1.0.1`) using Direct VPC Egress.
 - **Key Configuration**:
     - `private_ip_google_access = true` on the subnet was required for proper routing to the PSC Global Access IP.
